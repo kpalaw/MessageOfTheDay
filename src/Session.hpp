@@ -11,7 +11,6 @@
 class Session {
 public:
     using tcp = boost::asio::ip::tcp;
-    std::mutex& write_transaction_mutex_;
     
     Session(tcp::socket socket,
             MessageStore& store,
@@ -33,4 +32,5 @@ private:
     MessageStore& store_;
     Logger& logger_;
     std::atomic_bool& shutdown_requested_;
+    std::mutex& write_transaction_mutex_;
 };
