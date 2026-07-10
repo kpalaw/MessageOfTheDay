@@ -1,4 +1,4 @@
-# Message of the Day Technical Assessment
+# Message of the Day 
 
 A client/server implementation of a persistent Message of the Day service.
 
